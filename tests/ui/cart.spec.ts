@@ -10,7 +10,7 @@ import { parsePrice } from '../../src/utils/helpers';
 test.describe('Cart', () => {
   // TC-004 (positive): add two products, check price / quantity / total, then remove one
   test(
-    'UI | Add two products to cart, verify price, quantity, total and remove one | TC-004',
+    'UI | Add two products to cart, verify price, quantity, total and remove one | TC-005 (positive)',
     { tag: ['@regression', '@ui'] },
     async ({ pages, api }) => {
       // Link this test to its manual test case (shows up in the reports)

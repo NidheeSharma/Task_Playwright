@@ -56,10 +56,10 @@ test.describe('Search', () => {
 
   // TC-003 (negative): searching without the required `search_product` parameter is rejected
   test(
-    'API | Search without search_product returns 400 | TC-003',
+    'API | Search without search_product returns 400 | TC-004 (negative)',
     { tag: ['@regression', '@api', '@negative'] },
     async ({ api }) => {
-      test.info().annotations.push({ type: 'TC', description: 'TC-003' });
+      test.info().annotations.push({ type: 'TC', description: 'TC-004 (negative)' });
 
       // Send the request with an empty form, so the required parameter is missing
       const res = await api.products.searchRaw({});
