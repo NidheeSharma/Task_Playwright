@@ -10,11 +10,11 @@ import { normalizeText } from '../../src/utils/helpers';
 test.describe('Checkout', () => {
   // TC-005 (positive): a logged-in user places an order end to end
   test(
-    'Hybrid | Place order end to end as a logged-in user | TC-005',
+    'Hybrid | Place order end to end as a logged-in user | TC-006 (positive)',
     { tag: ['@smoke', '@regression', '@hybrid'] },
     async ({ pages, registeredUser }) => {
       // Link this test to its manual test case (shows up in the reports)
-      test.info().annotations.push({ type: 'TC', description: 'TC-005' });
+      test.info().annotations.push({ type: 'TC', description: 'TC-006 (positive)' });
 
       // `registeredUser` is created through the API by the fixture before the test starts
       // and deleted automatically afterwards, so this test needs no cleanup code.
